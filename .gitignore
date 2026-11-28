@@ -1,0 +1,45 @@
+# --- Dependencias / build ---
+.venv/
+venv/
+node_modules/
+vendor/
+__pycache__/
+dist/
+build/
+
+# --- Secretos ---
+.env
+.env.*
+!.env.example
+
+# --- Sistema / editor ---
+.DS_Store
+.Trash-1000/
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# --- Espejo de código de Legion (tiene su propio repo) ---
+Projects/code
+
+# --- Waterworks: tiene repos propios en la oficina ---
+Areas/Trabajo/Waterworks/
+
+# --- Archivos temporales ---
+*.tmp
+*.bak
+*~
+
+# --- Backup viejo de git (fuera de versionado) ---
+.git_backup*
+
+# --- Binarios y medios pesados (modelos, videos, audio) ---
+*.onnx
+*.bin
+*.mp4
+*.mp3
+*.wav
+*.ckpt
+*.safetensors
+*.pt
+*.pth
+*.gguf

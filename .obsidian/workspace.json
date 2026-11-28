@@ -1,0 +1,223 @@
+{
+  "main": {
+    "id": "efcecf2b3cb86a15",
+    "type": "split",
+    "children": [
+      {
+        "id": "03d98bf3ec2c776c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9143f91b4555c572",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Areas/Personal/fragancias/fragancias.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "fragancias"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2b10a3e1fc8674c9",
+    "type": "split",
+    "children": [
+      {
+        "id": "450529209584692c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "84851c4e0d508212",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "3ede2256e792ae8c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "7796d43809016f7f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "b9f06951322885e8",
+    "type": "split",
+    "children": [
+      {
+        "id": "b73ef61ca0a5e887",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8b131ddc1e7cf5e3",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Areas/Salud y Mente/Salud y Entranemiento/Suplementos.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "b4baeaa063ad4c37",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Areas/Salud y Mente/Salud y Entranemiento/Suplementos.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "e267d05a164c4efd",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "adc3654245827148",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "22f411937b3c4846",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Areas/Salud y Mente/Salud y Entranemiento/Suplementos.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "9143f91b4555c572",
+  "lastOpenFiles": [
+    "Areas/Salud y Mente/Salud y Entranemiento/Suplementos.md",
+    "Inbox/README.md",
+    "Areas/Salud y Mente/Salud y Entranemiento/Rutinas de Entrenamiento.md",
+    "Areas/Salud y Mente/Salud y Entranemiento/Rutina dia-noche.md",
+    "Areas/Vida y Hogar/Hogar/Tareas.md",
+    "Areas/Vida y Hogar/Compras/Supermercado/Lista Hogar.md",
+    "Areas/Vida y Hogar/Finanzas/Untitled.md",
+    "brainto/Welcome.md",
+    "Areas/Vida y Hogar/Finanzas/resumen.md",
+    "Areas/Vida y Hogar/Finanzas/README.md",
+    "Areas/Vida y Hogar/Finanzas/gastos_fijos.md",
+    "Areas/Vida y Hogar/Finanzas/deudas.md",
+    "Areas/Salud y Mente/Metas y Deseos/Habilidades Fisicas.md",
+    "Areas/Lab y  Tech/infraestructura.md",
+    "Areas/Salud y Mente/protocolo_salud.md",
+    "Areas/Salud y Mente/Untitled 1.md",
+    "Areas/Salud y Mente/Libros y Educacion/Educacion",
+    "Areas/Salud y Mente/Libros y Educacion/Libros",
+    "Areas/Salud y Mente/Metas y Deseos/Untitled",
+    "Areas/Salud y Mente/Libros y Educacion",
+    "Areas/Salud y Mente/Metas y Deseos",
+    "Areas/Salud y Mente/Untitled.md",
+    "Areas/Salud y Mente/Salud y Entranemiento",
+    "Areas/Vida y Hogar/Vehiculos/Kymco",
+    "Areas/Vida y Hogar/Vehiculos/Koleos",
+    "Areas/Vida y Hogar/Vehiculos/Aveo",
+    "Areas/Vida y Hogar/Vehiculos",
+    "Areas/Vida y Hogar/Compras/Untitled.md",
+    "README.md"
+  ]
+}

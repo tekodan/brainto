@@ -1,0 +1,133 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hormozi,Montserrat Black,72,&H00FFFFFF,&H0000FFFF,&H00000000,&H80000000,-1,0,0,0,100,100,1,0,1,6,3,2,70,70,320,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.12,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}P{\c&H00FFFFFF&\fscx100\fscy100} OLVÍDATE DE
+Dialogue: 0,0:00:00.12,0:00:00.36,Hormozi,,0,0,0,,P {\c&H0000EAFF&\fscx108\fscy108}OLVÍDATE{\c&H00FFFFFF&\fscx100\fscy100} DE
+Dialogue: 0,0:00:00.36,0:00:00.52,Hormozi,,0,0,0,,P OLVÍDATE {\c&H0000EAFF&\fscx108\fscy108}DE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:00.52,0:00:00.74,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}PAGAR{\c&H00FFFFFF&\fscx100\fscy100} POR APIS.
+Dialogue: 0,0:00:00.74,0:00:01.02,Hormozi,,0,0,0,,PAGAR {\c&H0000EAFF&\fscx108\fscy108}POR{\c&H00FFFFFF&\fscx100\fscy100} APIS.
+Dialogue: 0,0:00:01.02,0:00:01.55,Hormozi,,0,0,0,,PAGAR POR {\c&H0000EAFF&\fscx108\fscy108}APIS.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:01.78,0:00:02.20,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}EJECUTAR{\c&H00FFFFFF&\fscx100\fscy100} MODELOS DE
+Dialogue: 0,0:00:02.20,0:00:02.64,Hormozi,,0,0,0,,EJECUTAR {\c&H0000EAFF&\fscx108\fscy108}MODELOS{\c&H00FFFFFF&\fscx100\fscy100} DE
+Dialogue: 0,0:00:02.64,0:00:02.78,Hormozi,,0,0,0,,EJECUTAR MODELOS {\c&H0000EAFF&\fscx108\fscy108}DE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:02.78,0:00:03.04,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}IA{\c&H00FFFFFF&\fscx100\fscy100} EN TU
+Dialogue: 0,0:00:03.04,0:00:03.24,Hormozi,,0,0,0,,IA {\c&H0000EAFF&\fscx108\fscy108}EN{\c&H00FFFFFF&\fscx100\fscy100} TU
+Dialogue: 0,0:00:03.24,0:00:03.36,Hormozi,,0,0,0,,IA EN {\c&H0000EAFF&\fscx108\fscy108}TU{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:03.36,0:00:03.72,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}PROPIA{\c&H00FFFFFF&\fscx100\fscy100} MÁQUINA ES
+Dialogue: 0,0:00:03.72,0:00:04.10,Hormozi,,0,0,0,,PROPIA {\c&H0000EAFF&\fscx108\fscy108}MÁQUINA{\c&H00FFFFFF&\fscx100\fscy100} ES
+Dialogue: 0,0:00:04.10,0:00:04.44,Hormozi,,0,0,0,,PROPIA MÁQUINA {\c&H0000EAFF&\fscx108\fscy108}ES{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:04.44,0:00:04.58,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}EL{\c&H00FFFFFF&\fscx100\fscy100} CAMBIO DE
+Dialogue: 0,0:00:04.58,0:00:04.90,Hormozi,,0,0,0,,EL {\c&H0000EAFF&\fscx108\fscy108}CAMBIO{\c&H00FFFFFF&\fscx100\fscy100} DE
+Dialogue: 0,0:00:04.90,0:00:05.06,Hormozi,,0,0,0,,EL CAMBIO {\c&H0000EAFF&\fscx108\fscy108}DE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:05.06,0:00:05.30,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}JUEGO{\c&H00FFFFFF&\fscx100\fscy100} QUE NECESITAS.
+Dialogue: 0,0:00:05.30,0:00:05.52,Hormozi,,0,0,0,,JUEGO {\c&H0000EAFF&\fscx108\fscy108}QUE{\c&H00FFFFFF&\fscx100\fscy100} NECESITAS.
+Dialogue: 0,0:00:05.52,0:00:06.27,Hormozi,,0,0,0,,JUEGO QUE {\c&H0000EAFF&\fscx108\fscy108}NECESITAS.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:06.50,0:00:06.58,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}EL{\c&H00FFFFFF&\fscx100\fscy100} MAYOR BENEFICIO
+Dialogue: 0,0:00:06.58,0:00:06.84,Hormozi,,0,0,0,,EL {\c&H0000EAFF&\fscx108\fscy108}MAYOR{\c&H00FFFFFF&\fscx100\fscy100} BENEFICIO
+Dialogue: 0,0:00:06.84,0:00:07.50,Hormozi,,0,0,0,,EL MAYOR {\c&H0000EAFF&\fscx108\fscy108}BENEFICIO{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:07.50,0:00:07.72,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}ES{\c&H00FFFFFF&\fscx100\fscy100} LA PRIVACIDAD.
+Dialogue: 0,0:00:07.72,0:00:07.84,Hormozi,,0,0,0,,ES {\c&H0000EAFF&\fscx108\fscy108}LA{\c&H00FFFFFF&\fscx100\fscy100} PRIVACIDAD.
+Dialogue: 0,0:00:07.84,0:00:08.59,Hormozi,,0,0,0,,ES LA {\c&H0000EAFF&\fscx108\fscy108}PRIVACIDAD.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:08.80,0:00:08.96,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}TUS{\c&H00FFFFFF&\fscx100\fscy100} DATOS NUNCA
+Dialogue: 0,0:00:08.96,0:00:09.18,Hormozi,,0,0,0,,TUS {\c&H0000EAFF&\fscx108\fscy108}DATOS{\c&H00FFFFFF&\fscx100\fscy100} NUNCA
+Dialogue: 0,0:00:09.18,0:00:09.56,Hormozi,,0,0,0,,TUS DATOS {\c&H0000EAFF&\fscx108\fscy108}NUNCA{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:09.56,0:00:09.98,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}SALEN{\c&H00FFFFFF&\fscx100\fscy100} DE TU
+Dialogue: 0,0:00:09.98,0:00:10.10,Hormozi,,0,0,0,,SALEN {\c&H0000EAFF&\fscx108\fscy108}DE{\c&H00FFFFFF&\fscx100\fscy100} TU
+Dialogue: 0,0:00:10.10,0:00:10.22,Hormozi,,0,0,0,,SALEN DE {\c&H0000EAFF&\fscx108\fscy108}TU{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:10.22,0:00:10.82,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}PC,{\c&H00FFFFFF&\fscx100\fscy100} LO QUE
+Dialogue: 0,0:00:10.82,0:00:10.88,Hormozi,,0,0,0,,PC, {\c&H0000EAFF&\fscx108\fscy108}LO{\c&H00FFFFFF&\fscx100\fscy100} QUE
+Dialogue: 0,0:00:10.88,0:00:11.04,Hormozi,,0,0,0,,PC, LO {\c&H0000EAFF&\fscx108\fscy108}QUE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.04,0:00:11.16,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}ES{\c&H00FFFFFF&\fscx100\fscy100} CRUCIAL PARA
+Dialogue: 0,0:00:11.16,0:00:11.54,Hormozi,,0,0,0,,ES {\c&H0000EAFF&\fscx108\fscy108}CRUCIAL{\c&H00FFFFFF&\fscx100\fscy100} PARA
+Dialogue: 0,0:00:11.54,0:00:11.84,Hormozi,,0,0,0,,ES CRUCIAL {\c&H0000EAFF&\fscx108\fscy108}PARA{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:11.84,0:00:12.34,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}INFORMACIÓN{\c&H00FFFFFF&\fscx100\fscy100} SENSIBLE. LA
+Dialogue: 0,0:00:12.34,0:00:13.40,Hormozi,,0,0,0,,INFORMACIÓN {\c&H0000EAFF&\fscx108\fscy108}SENSIBLE.{\c&H00FFFFFF&\fscx100\fscy100} LA
+Dialogue: 0,0:00:13.40,0:00:13.48,Hormozi,,0,0,0,,INFORMACIÓN SENSIBLE. {\c&H0000EAFF&\fscx108\fscy108}LA{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:13.48,0:00:13.80,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}VELOCIDAD{\c&H00FFFFFF&\fscx100\fscy100} ES INIGUALABLE.
+Dialogue: 0,0:00:13.80,0:00:14.22,Hormozi,,0,0,0,,VELOCIDAD {\c&H0000EAFF&\fscx108\fscy108}ES{\c&H00FFFFFF&\fscx100\fscy100} INIGUALABLE.
+Dialogue: 0,0:00:14.22,0:00:15.05,Hormozi,,0,0,0,,VELOCIDAD ES {\c&H0000EAFF&\fscx108\fscy108}INIGUALABLE.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.18,0:00:15.28,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}NO{\c&H00FFFFFF&\fscx100\fscy100} ESPERES A
+Dialogue: 0,0:00:15.28,0:00:15.70,Hormozi,,0,0,0,,NO {\c&H0000EAFF&\fscx108\fscy108}ESPERES{\c&H00FFFFFF&\fscx100\fscy100} A
+Dialogue: 0,0:00:15.70,0:00:15.82,Hormozi,,0,0,0,,NO ESPERES {\c&H0000EAFF&\fscx108\fscy108}A{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:15.82,0:00:15.90,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}LA{\c&H00FFFFFF&\fscx100\fscy100} RED. EL
+Dialogue: 0,0:00:15.90,0:00:16.52,Hormozi,,0,0,0,,LA {\c&H0000EAFF&\fscx108\fscy108}RED.{\c&H00FFFFFF&\fscx100\fscy100} EL
+Dialogue: 0,0:00:16.52,0:00:16.60,Hormozi,,0,0,0,,LA RED. {\c&H0000EAFF&\fscx108\fscy108}EL{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:16.60,0:00:17.10,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}PROCESAMIENTO{\c&H00FFFFFF&\fscx100\fscy100} LOCAL TE
+Dialogue: 0,0:00:17.10,0:00:17.48,Hormozi,,0,0,0,,PROCESAMIENTO {\c&H0000EAFF&\fscx108\fscy108}LOCAL{\c&H00FFFFFF&\fscx100\fscy100} TE
+Dialogue: 0,0:00:17.48,0:00:17.74,Hormozi,,0,0,0,,PROCESAMIENTO LOCAL {\c&H0000EAFF&\fscx108\fscy108}TE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:17.74,0:00:17.86,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}DA{\c&H00FFFFFF&\fscx100\fscy100} UNA RESPUESTA
+Dialogue: 0,0:00:17.86,0:00:18.02,Hormozi,,0,0,0,,DA {\c&H0000EAFF&\fscx108\fscy108}UNA{\c&H00FFFFFF&\fscx100\fscy100} RESPUESTA
+Dialogue: 0,0:00:18.02,0:00:18.34,Hormozi,,0,0,0,,DA UNA {\c&H0000EAFF&\fscx108\fscy108}RESPUESTA{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:18.34,0:00:19.18,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}INSTANTÁNEA{\c&H00FFFFFF&\fscx100\fscy100} A TUS
+Dialogue: 0,0:00:19.18,0:00:19.34,Hormozi,,0,0,0,,INSTANTÁNEA {\c&H0000EAFF&\fscx108\fscy108}A{\c&H00FFFFFF&\fscx100\fscy100} TUS
+Dialogue: 0,0:00:19.34,0:00:19.52,Hormozi,,0,0,0,,INSTANTÁNEA A {\c&H0000EAFF&\fscx108\fscy108}TUS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:19.52,0:00:20.56,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}PETICIONES.{\c&H00FFFFFF&\fscx100\fscy100} EL ERROR
+Dialogue: 0,0:00:20.56,0:00:20.60,Hormozi,,0,0,0,,PETICIONES. {\c&H0000EAFF&\fscx108\fscy108}EL{\c&H00FFFFFF&\fscx100\fscy100} ERROR
+Dialogue: 0,0:00:20.60,0:00:20.82,Hormozi,,0,0,0,,PETICIONES. EL {\c&H0000EAFF&\fscx108\fscy108}ERROR{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:20.82,0:00:21.10,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}ES{\c&H00FFFFFF&\fscx100\fscy100} DEPENDER DE
+Dialogue: 0,0:00:21.10,0:00:21.44,Hormozi,,0,0,0,,ES {\c&H0000EAFF&\fscx108\fscy108}DEPENDER{\c&H00FFFFFF&\fscx100\fscy100} DE
+Dialogue: 0,0:00:21.44,0:00:21.60,Hormozi,,0,0,0,,ES DEPENDER {\c&H0000EAFF&\fscx108\fscy108}DE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:21.60,0:00:22.50,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}TERCEROS.{\c&H00FFFFFF&\fscx100\fscy100} ESTO NO
+Dialogue: 0,0:00:22.50,0:00:22.72,Hormozi,,0,0,0,,TERCEROS. {\c&H0000EAFF&\fscx108\fscy108}ESTO{\c&H00FFFFFF&\fscx100\fscy100} NO
+Dialogue: 0,0:00:22.72,0:00:22.88,Hormozi,,0,0,0,,TERCEROS. ESTO {\c&H0000EAFF&\fscx108\fscy108}NO{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:22.88,0:00:23.16,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}SOLO{\c&H00FFFFFF&\fscx100\fscy100} LIMITA TU
+Dialogue: 0,0:00:23.16,0:00:23.58,Hormozi,,0,0,0,,SOLO {\c&H0000EAFF&\fscx108\fscy108}LIMITA{\c&H00FFFFFF&\fscx100\fscy100} TU
+Dialogue: 0,0:00:23.58,0:00:23.74,Hormozi,,0,0,0,,SOLO LIMITA {\c&H0000EAFF&\fscx108\fscy108}TU{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:23.74,0:00:24.60,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}POTENCIAL,{\c&H00FFFFFF&\fscx100\fscy100} SINO QUE
+Dialogue: 0,0:00:24.60,0:00:24.72,Hormozi,,0,0,0,,POTENCIAL, {\c&H0000EAFF&\fscx108\fscy108}SINO{\c&H00FFFFFF&\fscx100\fscy100} QUE
+Dialogue: 0,0:00:24.72,0:00:24.88,Hormozi,,0,0,0,,POTENCIAL, SINO {\c&H0000EAFF&\fscx108\fscy108}QUE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:24.88,0:00:25.28,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}DISPARA{\c&H00FFFFFF&\fscx100\fscy100} LOS COSTOS
+Dialogue: 0,0:00:25.28,0:00:25.48,Hormozi,,0,0,0,,DISPARA {\c&H0000EAFF&\fscx108\fscy108}LOS{\c&H00FFFFFF&\fscx100\fscy100} COSTOS
+Dialogue: 0,0:00:25.48,0:00:25.82,Hormozi,,0,0,0,,DISPARA LOS {\c&H0000EAFF&\fscx108\fscy108}COSTOS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:25.82,0:00:26.36,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}OPERATIVOS{\c&H00FFFFFF&\fscx100\fscy100} A LARGO
+Dialogue: 0,0:00:26.36,0:00:26.58,Hormozi,,0,0,0,,OPERATIVOS {\c&H0000EAFF&\fscx108\fscy108}A{\c&H00FFFFFF&\fscx100\fscy100} LARGO
+Dialogue: 0,0:00:26.58,0:00:26.84,Hormozi,,0,0,0,,OPERATIVOS A {\c&H0000EAFF&\fscx108\fscy108}LARGO{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:26.84,0:00:27.54,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}PLAZO.{\c&H00FFFFFF&\fscx100\fscy100} LA SOLUCIÓN
+Dialogue: 0,0:00:27.54,0:00:27.68,Hormozi,,0,0,0,,PLAZO. {\c&H0000EAFF&\fscx108\fscy108}LA{\c&H00FFFFFF&\fscx100\fscy100} SOLUCIÓN
+Dialogue: 0,0:00:27.68,0:00:28.12,Hormozi,,0,0,0,,PLAZO. LA {\c&H0000EAFF&\fscx108\fscy108}SOLUCIÓN{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:28.12,0:00:28.46,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}ES{\c&H00FFFFFF&\fscx100\fscy100} LA PERSONALIZACIÓN.
+Dialogue: 0,0:00:28.46,0:00:28.60,Hormozi,,0,0,0,,ES {\c&H0000EAFF&\fscx108\fscy108}LA{\c&H00FFFFFF&\fscx100\fscy100} PERSONALIZACIÓN.
+Dialogue: 0,0:00:28.60,0:00:29.50,Hormozi,,0,0,0,,ES LA {\c&H0000EAFF&\fscx108\fscy108}PERSONALIZACIÓN.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:29.50,0:00:30.26,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}PUEDES{\c&H00FFFFFF&\fscx100\fscy100} ENTRENAR MODELOS
+Dialogue: 0,0:00:30.26,0:00:30.66,Hormozi,,0,0,0,,PUEDES {\c&H0000EAFF&\fscx108\fscy108}ENTRENAR{\c&H00FFFFFF&\fscx100\fscy100} MODELOS
+Dialogue: 0,0:00:30.66,0:00:31.18,Hormozi,,0,0,0,,PUEDES ENTRENAR {\c&H0000EAFF&\fscx108\fscy108}MODELOS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:31.18,0:00:31.32,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}CON{\c&H00FFFFFF&\fscx100\fscy100} TUS PROPIOS
+Dialogue: 0,0:00:31.32,0:00:31.54,Hormozi,,0,0,0,,CON {\c&H0000EAFF&\fscx108\fscy108}TUS{\c&H00FFFFFF&\fscx100\fscy100} PROPIOS
+Dialogue: 0,0:00:31.54,0:00:31.92,Hormozi,,0,0,0,,CON TUS {\c&H0000EAFF&\fscx108\fscy108}PROPIOS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:31.92,0:00:32.18,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}DATOS{\c&H00FFFFFF&\fscx100\fscy100} PARA TAREAS
+Dialogue: 0,0:00:32.18,0:00:32.52,Hormozi,,0,0,0,,DATOS {\c&H0000EAFF&\fscx108\fscy108}PARA{\c&H00FFFFFF&\fscx100\fscy100} TAREAS
+Dialogue: 0,0:00:32.52,0:00:32.96,Hormozi,,0,0,0,,DATOS PARA {\c&H0000EAFF&\fscx108\fscy108}TAREAS{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:32.96,0:00:33.24,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}SÚPER{\c&H00FFFFFF&\fscx100\fscy100} ESPECÍFICAS DE
+Dialogue: 0,0:00:33.24,0:00:34.06,Hormozi,,0,0,0,,SÚPER {\c&H0000EAFF&\fscx108\fscy108}ESPECÍFICAS{\c&H00FFFFFF&\fscx100\fscy100} DE
+Dialogue: 0,0:00:34.06,0:00:34.18,Hormozi,,0,0,0,,SÚPER ESPECÍFICAS {\c&H0000EAFF&\fscx108\fscy108}DE{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:34.18,0:00:34.30,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}TU{\c&H00FFFFFF&\fscx100\fscy100} NEGOCIO. CONTROL
+Dialogue: 0,0:00:34.30,0:00:35.10,Hormozi,,0,0,0,,TU {\c&H0000EAFF&\fscx108\fscy108}NEGOCIO.{\c&H00FFFFFF&\fscx100\fscy100} CONTROL
+Dialogue: 0,0:00:35.10,0:00:35.42,Hormozi,,0,0,0,,TU NEGOCIO. {\c&H0000EAFF&\fscx108\fscy108}CONTROL{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:35.42,0:00:36.14,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}TOTAL,{\c&H00FFFFFF&\fscx100\fscy100} VELOCIDAD Y
+Dialogue: 0,0:00:36.14,0:00:36.38,Hormozi,,0,0,0,,TOTAL, {\c&H0000EAFF&\fscx108\fscy108}VELOCIDAD{\c&H00FFFFFF&\fscx100\fscy100} Y
+Dialogue: 0,0:00:36.38,0:00:36.86,Hormozi,,0,0,0,,TOTAL, VELOCIDAD {\c&H0000EAFF&\fscx108\fscy108}Y{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:36.86,0:00:37.34,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}SOBERANÍA{\c&H00FFFFFF&\fscx100\fscy100} DE DATOS.
+Dialogue: 0,0:00:37.34,0:00:37.48,Hormozi,,0,0,0,,SOBERANÍA {\c&H0000EAFF&\fscx108\fscy108}DE{\c&H00FFFFFF&\fscx100\fscy100} DATOS.
+Dialogue: 0,0:00:37.48,0:00:37.95,Hormozi,,0,0,0,,SOBERANÍA DE {\c&H0000EAFF&\fscx108\fscy108}DATOS.{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:38.28,0:00:38.66,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}EMPIEZA{\c&H00FFFFFF&\fscx100\fscy100} A EJECUTAR
+Dialogue: 0,0:00:38.66,0:00:38.82,Hormozi,,0,0,0,,EMPIEZA {\c&H0000EAFF&\fscx108\fscy108}A{\c&H00FFFFFF&\fscx100\fscy100} EJECUTAR
+Dialogue: 0,0:00:38.82,0:00:39.22,Hormozi,,0,0,0,,EMPIEZA A {\c&H0000EAFF&\fscx108\fscy108}EJECUTAR{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:39.22,0:00:39.66,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}MODELOS{\c&H00FFFFFF&\fscx100\fscy100} LOCALES Y
+Dialogue: 0,0:00:39.66,0:00:40.20,Hormozi,,0,0,0,,MODELOS {\c&H0000EAFF&\fscx108\fscy108}LOCALES{\c&H00FFFFFF&\fscx100\fscy100} Y
+Dialogue: 0,0:00:40.20,0:00:40.36,Hormozi,,0,0,0,,MODELOS LOCALES {\c&H0000EAFF&\fscx108\fscy108}Y{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:40.36,0:00:40.92,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}TRANSFORMA{\c&H00FFFFFF&\fscx100\fscy100} TU FLUJO
+Dialogue: 0,0:00:40.92,0:00:41.08,Hormozi,,0,0,0,,TRANSFORMA {\c&H0000EAFF&\fscx108\fscy108}TU{\c&H00FFFFFF&\fscx100\fscy100} FLUJO
+Dialogue: 0,0:00:41.08,0:00:41.46,Hormozi,,0,0,0,,TRANSFORMA TU {\c&H0000EAFF&\fscx108\fscy108}FLUJO{\c&H00FFFFFF&\fscx100\fscy100}
+Dialogue: 0,0:00:41.46,0:00:41.52,Hormozi,,0,0,0,,{\c&H0000EAFF&\fscx108\fscy108}DE{\c&H00FFFFFF&\fscx100\fscy100} TRABAJO AHORA.
+Dialogue: 0,0:00:41.52,0:00:41.82,Hormozi,,0,0,0,,DE {\c&H0000EAFF&\fscx108\fscy108}TRABAJO{\c&H00FFFFFF&\fscx100\fscy100} AHORA.
+Dialogue: 0,0:00:41.82,0:00:42.38,Hormozi,,0,0,0,,DE TRABAJO {\c&H0000EAFF&\fscx108\fscy108}AHORA.{\c&H00FFFFFF&\fscx100\fscy100}

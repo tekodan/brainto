@@ -1,0 +1,34 @@
+/* ── Brainto: estilos visuales ─────────────────────────── */
+
+/* Callouts más visibles */
+.callout {
+  border-radius: 8px;
+  padding: 12px 16px;
+}
+
+/* Etiquetas (tags) con pastillas de color */
+.tag {
+  background-color: var(--background-modifier-hover);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 12px;
+  padding: 2px 10px;
+  font-size: 0.8em;
+  color: var(--text-accent);
+}
+
+/* Tablas con cabecera destacada */
+th {
+  background-color: var(--background-secondary);
+  font-weight: 700;
+}
+
+/* Checklists un poco más grandes y espaciadas */
+.markdown-preview-view .task-list-item,
+.markdown-source-view.mod-cm6 .HyperMD-task-line {
+  line-height: 1.7;
+}
+
+/* Wikilinks con color de acento */
+a.internal-link {
+  text-decoration-color: var(--text-accent);
+}
