@@ -46,7 +46,7 @@ Verificado el 26/11/2026.
 - **Equipo:** Orange Pi 5 Pro, SoC RK3588, 8 GB RAM, `aarch64`. Hostname `orangepi5pro`.
 - **Kernel:** `6.1.172-vendor-rk35xx` (dominio RKNPU2).
 - **Red:** `192.168.1.250` /24 · tailscale `100.126.23.34`/32 · docker `172.17.0.1`.
-- **Alimentación / energia:** por confirmar (siempre encendida → "siempre ON").
+- **Alimentación / energia:** vía **adaptador Ugreen 200W** enchufado a la **UPS Powest 600W** (respaldo de batería). Ver sección *Energía y protección eléctrica* abajo. Siempre ON.
 
 ### LLM local (RKLLama) — verificado ✅
 - Servidor **rkllama** corriendo: `127.0.0.1:8080` (`rkllama.service`, systemd user).
@@ -90,6 +90,25 @@ Verificado el 26/11/2026.
 - **Por defecto usar siempre la IP de la LAN** para evitar el cuello de botella de DERP de Tailscale (~10 Mbps).
 - **Tailscale solo para acceso cuando se está fuera de casa.**
 - Tailscale (OpenVPN) habilitado en este host como cliente.
+
+---
+
+## Energía y protección eléctrica (UPS / AVR)
+
+Registrado 28/11/2026 (instalación hecha por Dani).
+
+**UPS 250W (escritorio):**
+- **Monitor** → conectado a esta UPS (marca por confirmar).
+- **PC personal** → conectado a **AVR** (regulador de voltaje), no a UPS.
+
+**UPS Powest 600W (homelab / red):**
+- **Prusa MK3S Plus** → directa a la UPS.
+- **Adaptador Ugreen 200W** → conectado a la UPS; de él se alimentan:
+  - **Switch Gigabit** (LAN `192.168.1.0/24`)
+  - **Orange Pi 5 Pro** (núcleo 24/7)
+  - **Router Cudy AX3000** (travel router)
+
+> Con esto el núcleo 24/7 (OPi + router + switch) queda con respaldo de batería ante cortes de luz, y la Prusa protegida.
 
 ---
 
