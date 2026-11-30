@@ -1,0 +1,3 @@
+- [ ] Levantamientos de pantorrillas
+- [ ] Levantar las piernas un rato
+- [ ] Yoga en silla (fácil)
