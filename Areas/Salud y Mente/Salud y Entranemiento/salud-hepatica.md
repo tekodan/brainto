@@ -14,10 +14,16 @@
 - Pausados: omega 3, creatina, lecitina, berberina, vitamina D
 
 ## Plan de estudios (pendiente)
-- [ ] Perfil hepático: AST, ALT, GGT, FA, bilirrubinas, albúmina, INR
-- [ ] Perfil lipídico + glucosa/HbA1c (factor de riesgo de hígado graso)
-- [ ] Ecografía abdominal (vesícula + hígado) — pedir FibroScan si hay esteatosis
+- [ ] Perfil hepático: TGO/AST, TGP/ALT, GGT, FA, bilirrubinas total y directa, albúmina, proteínas totales, TP/INR
+- [ ] Hemograma completo (plaquetas = dato clave hepático)
+- [ ] Perfil lipídico: colesterol total, HDL, LDL, trigliceridos
+- [ ] Glucosa en ayunas (y HbA1c si sale alta)
+- [ ] Serología viral B y C (HBsAg, anti-VHC) — estado viral basal, descarta mal diagnóstico de la hepatitis A
+- [ ] Ecografía abdominal superior (hígado + vesícula + vías biliares), ayunas 6-8h
+- [ ] FibroScan — solo si eco muestra esteatosis o transaminasas altas
 - [ ] Consulta con gastroenterología si algo sale alterado
+
+Logística: todo en ayunas, una sola mañana (sangre + eco mismo día). Particular ~$150-300k COP; con EPS sale cero con ordenamiento.
 
 ## Banderas rojas (ir a urgencias si aparece)
 - Ojos/piel amarillos, orina oscura (color Coca-Cola), heces pálidas
