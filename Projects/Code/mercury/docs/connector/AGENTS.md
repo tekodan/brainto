@@ -1,0 +1,1 @@
+../../nest-magento-connector/AGENTS.md

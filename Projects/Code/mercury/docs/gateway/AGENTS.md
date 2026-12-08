@@ -1,0 +1,1 @@
+../../gateway/AGENTS.md

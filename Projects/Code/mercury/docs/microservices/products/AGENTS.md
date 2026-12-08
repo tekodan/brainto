@@ -1,0 +1,1 @@
+../../../products/AGENTS.md

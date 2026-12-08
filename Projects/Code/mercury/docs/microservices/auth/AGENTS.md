@@ -1,0 +1,1 @@
+../../../magento-auth/AGENTS.md

@@ -1,0 +1,1 @@
+../../../project-folder/AGENTS.md
