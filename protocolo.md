@@ -18,8 +18,11 @@ Este documento es el contrato oficial de convivencia y operación que rige a tod
    - Acceso a Brainto: Montaje de red Samba (`/mnt/brainto` o equivalente).
    - Horario operativo: Puede apagarse en horas no laborales (típicamente después de las 18:30).
 
-3. Repositorio Remoto:
-   - GitHub privado (`tekodan/brainto`). Sincronizado exclusivamente desde OPi.
+3. Repositorio Remoto & Fallback de Red:
+   - URL SSH: `git@github.com:tekodan/brainto.git`
+   - URL HTTPS: `https://github.com/tekodan/brainto.git`
+   - Autoridad de escritura: Orange Pi (`192.168.1.250`) es la única autorizada para hacer commit y push oficiales.
+   - Fallback de lectura: Si el recurso compartido de red (Samba) no está disponible en Legion u otro cliente, los agentes deben usar este repositorio de GitHub como réplica de respaldo para consultar `protocolo.md`, notas de proyectos o contexto histórico.
 
 ---
 
