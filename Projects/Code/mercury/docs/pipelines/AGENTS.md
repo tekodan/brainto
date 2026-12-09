@@ -1,1 +1,0 @@
-../../pipelines/AGENTS.md
