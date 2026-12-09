@@ -23,8 +23,10 @@ Trash/
 # --- Espejo de código de Legion (tiene su propio repo) ---
 Projects/code
 
-# --- Waterworks: tiene repos propios en la oficina ---
-Areas/Trabajo/Waterworks/
+# --- Waterworks: tiene repos propios en la oficina (ignorar tickets y temporales, pero sincronizar repos/ y notas) ---
+Areas/Trabajo/Waterworks/*
+!Areas/Trabajo/Waterworks/repos/
+!Areas/Trabajo/Waterworks/waterworks.md
 
 # --- Archivos temporales ---
 *.tmp
