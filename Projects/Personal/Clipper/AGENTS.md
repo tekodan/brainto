@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-Hardware and software reference project for converting an **Original Prusa i3 MK3S+** (Einsy Rambo / `atmega2560`, 24V) to **Klipper** hosted on an **Orange Pi Zero 2W**. Currently contains the planning, wiring, flashing, and calibration guide; Klipper configuration files (e.g., `printer.cfg`) will be added here as the build progresses.
+Hardware and software reference project for converting an **Original Prusa i3 MK3S+** (Einsy Rambo / `atmega2560`, 24V) to **Klipper** hosted on an **Orange Pi Zero 2W**. Currently contains the planning, wiring, flashing, and calibration guide; Klipper configuration files (e.g., `printer.cfg`) will be added here as the build progresses. test
 
 ## Directory Structure
 
