@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Areas/Personal/fragancias/fragancias.md",
+                "file": "Agentes/Bitacora/2026-12-08.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "fragancias"
+              "title": "2026-12-08"
             }
           }
         ]
@@ -190,34 +190,41 @@
   },
   "active": "9143f91b4555c572",
   "lastOpenFiles": [
-    "Areas/Salud y Mente/Salud y Entranemiento/Suplementos.md",
-    "Inbox/README.md",
-    "Areas/Salud y Mente/Salud y Entranemiento/Rutinas de Entrenamiento.md",
-    "Areas/Salud y Mente/Salud y Entranemiento/Rutina dia-noche.md",
+    "Resources/ai_stack.md",
+    "Resources/Habitos.md",
+    "Resources/Finanzas.md",
+    "Resources/Compras.md",
+    "Areas/Salud y Mente/Salud y Entranemiento/habitos-diarios.md",
+    "README.md",
+    "protocolo.md",
+    "Trash/pendientes-activos.md",
+    "Home.md",
+    "Resources/Diario/2026-10-07.md",
+    "Resources/Servicios.md",
+    "Resources/README.md",
     "Areas/Vida y Hogar/Hogar/Tareas.md",
     "Areas/Vida y Hogar/Compras/Supermercado/Lista Hogar.md",
-    "Areas/Vida y Hogar/Finanzas/Untitled.md",
-    "brainto/Welcome.md",
-    "Areas/Vida y Hogar/Finanzas/resumen.md",
-    "Areas/Vida y Hogar/Finanzas/README.md",
-    "Areas/Vida y Hogar/Finanzas/gastos_fijos.md",
-    "Areas/Vida y Hogar/Finanzas/deudas.md",
-    "Areas/Salud y Mente/Metas y Deseos/Habilidades Fisicas.md",
-    "Areas/Lab y  Tech/infraestructura.md",
-    "Areas/Salud y Mente/protocolo_salud.md",
-    "Areas/Salud y Mente/Untitled 1.md",
+    "Areas/Vida y Hogar/Compras/Calle/pendientes-compra.md",
+    "Areas/Trabajo/entrevistas-respuestas.md",
+    "Areas/Trabajo/pendientes-trabajo.md",
+    "Areas/Trabajo/Waterworks/waterworks.md",
+    "Areas/Trabajo/Waterworks/tickets/WEBDEV-1583.md",
+    "Areas/Trabajo/Waterworks/tickets/WEBDEV-1760.md",
+    "Areas/Trabajo/Waterworks/tickets/WEBDEV-1765.md",
+    "Areas/Trabajo/Waterworks/tickets/WEBDEV-1783.md",
+    "Areas/Trabajo/Waterworks/tickets/WEBDEV-1790.md",
+    "Areas/Trabajo/Waterworks/tickets/WEBDEV-1409.md",
+    "Areas/Trabajo/Waterworks/tickets/WEBDEV-949.md",
+    "Areas/Trabajo/Waterworks/tickets/WEBDEV-289.md",
     "Areas/Salud y Mente/Libros y Educacion/Educacion",
     "Areas/Salud y Mente/Libros y Educacion/Libros",
     "Areas/Salud y Mente/Metas y Deseos/Untitled",
     "Areas/Salud y Mente/Libros y Educacion",
     "Areas/Salud y Mente/Metas y Deseos",
-    "Areas/Salud y Mente/Untitled.md",
     "Areas/Salud y Mente/Salud y Entranemiento",
     "Areas/Vida y Hogar/Vehiculos/Kymco",
     "Areas/Vida y Hogar/Vehiculos/Koleos",
     "Areas/Vida y Hogar/Vehiculos/Aveo",
-    "Areas/Vida y Hogar/Vehiculos",
-    "Areas/Vida y Hogar/Compras/Untitled.md",
-    "README.md"
+    "Areas/Vida y Hogar/Vehiculos"
   ]
 }

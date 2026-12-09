@@ -17,6 +17,10 @@
 - [ ] 👓 **Usar gafas**
 - [ ] 💧 **Aplicar gotas** (ojos)
 - [ ] 💊 **Omega + lecitina**
+- [ ] Levantamientos de pantorrillas
+- [ ] Levantar las piernas un rato
+- [ ] Yoga en silla (fácil)
+
 
 ## 🍽️ Comidas y Mediodía
 - [ ] 🍎 **Vinagre de manzana** — 1 cda en agua 10 min antes de comidas con carbohidratos
