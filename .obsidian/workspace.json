@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Agentes/Bitacora/2026-12-08.md",
+                "file": "Inbox/2026-12-10 - Idea - cuando-me-bloqueo-con-un-probl.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-12-08"
+              "title": "2026-12-10 - Idea - cuando-me-bloqueo-con-un-probl"
             }
           }
         ]
@@ -41,7 +41,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false,
+                "autoReveal": true,
                 "showSearch": false,
                 "searchQuery": ""
               },
@@ -190,15 +190,21 @@
   },
   "active": "9143f91b4555c572",
   "lastOpenFiles": [
+    "Inbox/2026-12-10 - Idea - la-sobrecarga-financiera-del-d.md",
+    "Inbox/2026-12-10 - Idea - reflexi-n-sobre-impuestos-y-ce.md",
+    "Inbox/2026-12-10 - Idea - reconocer-el-deseo-como-una-em.md",
+    "Inbox/2026-12-10 - Idea - cuando-me-bloqueo-con-un-probl.md",
+    "Diario/2026-12-10.md",
+    "Projects/Personal/ai-engineer/AGENTS.md",
+    "Areas/Lab y Tech/ecosistema-tech.md",
+    "Agentes/Bitacora/2026-12-08.md",
     "Areas/Vida y Hogar/Finanzas/suscripciones.md",
     "Areas/Vida y Hogar/ecosistema-nube.md",
-    "Areas/Lab y Tech/ecosistema-tech.md",
     "Areas/Salud y Mente/Salud y Entranemiento/salud-dental.md",
     "Areas/Salud y Mente/Salud y Entranemiento/registro-pesadez.md",
     "Areas/Salud y Mente/Salud y Entranemiento/habitos-diarios.md",
     "Areas/Salud y Mente/Salud y Entranemiento/ciclo-menstrual.md",
     "Areas/Salud y Mente/Salud y Entranemiento/ansiedad-y-sistema-nervioso.md",
-    "Agentes/Bitacora/2026-12-08.md",
     "Resources/ai_stack.md",
     "Resources/Habitos.md",
     "Resources/Finanzas.md",
@@ -210,12 +216,6 @@
     "Resources/Diario/2026-10-07.md",
     "Resources/Servicios.md",
     "Resources/README.md",
-    "Areas/Vida y Hogar/Hogar/Tareas.md",
-    "Areas/Vida y Hogar/Compras/Supermercado/Lista Hogar.md",
-    "Areas/Vida y Hogar/Compras/Calle/pendientes-compra.md",
-    "Areas/Trabajo/entrevistas-respuestas.md",
-    "Areas/Trabajo/pendientes-trabajo.md",
-    "Areas/Trabajo/Waterworks/waterworks.md",
     "Areas/Salud y Mente/Libros y Educacion/Educacion",
     "Areas/Salud y Mente/Libros y Educacion/Libros",
     "Areas/Salud y Mente/Metas y Deseos/Untitled",
