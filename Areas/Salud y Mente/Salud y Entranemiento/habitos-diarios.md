@@ -35,3 +35,17 @@
 - [ ] 🧴 **Niacinamida**
 - [ ] 🧴 **Retinol**
 - [ ] 🚰 **Corte de agua** — sin líquidos 2h antes de dormir
+
+## 🧠 Estrategias TDAH / Manejo mental (establecidas)
+- [ ] 🥋 **Sombra diaria** — capoeira/muay thai sin contacto (ejercicio + descarga somática)
+- [ ] 🧘 **Yoga en silla** — movilidad y calma
+- [ ] 🫁 **Respiración con afirmaciones** — regulación emocional
+- [ ] 👆 **Tapping (EFT)** cuando algo molesta — descarga inmediata
+- [ ] ✍️ **Escritura** — procesamiento de emociones
+- [ ] 🧘 **Meditación** ~8 años de práctica constante
+- [ ] 🖥️ **Caminadora de escritorio** — movimiento durante trabajo
+
+## 🎯 Objetivo a largo plazo
+- Ser saludable y juvenil hasta la vejez
+- Mantener hábito deportivo establecido
+- Mejorar en todo sentido: salud, mente, cuerpo,社交
