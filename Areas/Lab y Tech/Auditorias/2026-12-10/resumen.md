@@ -1,6 +1,6 @@
-# Resumen ejecutivo de auditoría — 2026-12-10 11:36
+# Resumen ejecutivo de auditoría — 2026-12-10 12:20
 
-**Modo**: --wifi · **Hosts**: 12 · **APs WiFi**: 0 · **BT**: 0 · **CVEs correlacionados**: 0
+**Modo**: --wifi · **Hosts**: 0 · **APs WiFi**: 73 · **BT**: 0 · **CVEs correlacionados**: 0
 
 ## Severidad de hallazgos
 
@@ -8,11 +8,23 @@
 |---|---|
 | CRITICA | 0 |
 | ALTA | 0 |
-| MEDIA | 0 |
+| MEDIA | 13 |
 | BAJA | 0 |
 
 ## Top hallazgos priorizados
 
+- **[MEDIA]** (aire) — WiFi WPA con TKIP (cifrado obsoleto) · ATT&CK T1557
+- **[MEDIA]** (aire) — WiFi WPA con TKIP (cifrado obsoleto) · ATT&CK T1557
+- **[MEDIA]** (aire) — WiFi WPA con TKIP (cifrado obsoleto) · ATT&CK T1557
+- **[MEDIA]** (aire) — WiFi WPA con TKIP (cifrado obsoleto) · ATT&CK T1557
+- **[MEDIA]** (aire) — WiFi WPA con TKIP (cifrado obsoleto) · ATT&CK T1557
+- **[MEDIA]** (aire) — WiFi WPA con TKIP (cifrado obsoleto) · ATT&CK T1557
+- **[MEDIA]** (aire) — WiFi WPA con TKIP (cifrado obsoleto) · ATT&CK T1557
+- **[MEDIA]** (aire) — WiFi WPA con TKIP (cifrado obsoleto) · ATT&CK T1557
+- **[MEDIA]** (aire) — WiFi WPA con TKIP (cifrado obsoleto) · ATT&CK T1557
+- **[MEDIA]** (aire) — WiFi WPA con TKIP (cifrado obsoleto) · ATT&CK T1557
+- **[MEDIA]** (aire) — WiFi WPA con TKIP (cifrado obsoleto) · ATT&CK T1557
+- **[MEDIA]** (aire) — WiFi WPA con TKIP (cifrado obsoleto) · ATT&CK T1557
 
 ## Contraingeniería — cómo te ve un atacante
 
