@@ -5,30 +5,42 @@
 
 ## ⚠️ Nota importante: aclaración de alcance
 
-El nombre de la carpeta es **`homebox`**, y el proyecto real que inspiró el nombre es
+El nombre de la carpeta es **`homebox`**, y el proyecto real es
 **[PhoneBox](https://github.com/ersinkoc/phonebox)** (confirmado por el usuario, Ronin).
 
-- **PhoneBox** (ersinkoc/phonebox, MIT): app Android que convierte un celular viejo en un
-  panel de escritorio para la PC — stats de CPU/GPU/RAM/discos/red, controles touch, macros,
-  sesiones de coding agents, etc. Funciona por **USB o Wi-Fi pairing**, sin root ni cloud.
-  Desktop agent para Linux (.NET 10) con instalador `setup.sh`.
+- **PhoneBox** (ersinkoc/phonebox, MIT): app Android + desktop agent (.NET 10) que convierte un
+  Android viejo en un panel de monitoreo/control de la PC. Stats de CPU/GPU/RAM/discos/red,
+  widgets Docker/Podman, control touch, macros. Conexión **USB o Wi-Fi** (con soporte Tailscale),
+  sin root ni cloud.
 - **NO** es Homebox (homebox.software, la app de inventario doméstico) — no confundir.
-- **NO** es el proyecto de monitoreo con Netdata que se había considerado antes
-  (se descarta en favor de PhoneBox, que además da el dashboard en el celular directo).
+- **NO** es el proyecto de monitoreo con Netdata/Docker que se había considerado en la versión
+  anterior de este archivo (se descartó en favor de PhoneBox).
 
 ## Objetivo del proyecto
 
-Usar PhoneBox para monitorear y controlar la máquina local (Omarchy/Linux):
+Usar PhoneBox para monitorear **tres máquinas**:
 
-- Stats del PC (CPU, RAM, discos, red) en un Android viejo como panel de escritorio.
-- Conexión por USB (ADB ya está instalado en el sistema, `/usr/bin/adb`) o Wi-Fi.
-- Pendiente de confirmar: modelo/versión Android del celular y tipo de conexión (USB vs Wi-Fi).
+| Máquina | Qué es | Acceso |
+|---|---|---|
+| **opi** | Orange Pi 5 Pro, aarch64, Armbian (glibc) — donde corre este agente | 192.168.1.250 LAN + Tailscale (`orangepi5pro`) |
+| **colossus** | servidor externo | SSH por IP pública / Tailscale (`colossus`, 100.66.199.56) |
+| **legion** | portátil personal del usuario | 192.168.1.248 LAN (el usuario aclaró que NO está en Tailscale, al 2026-02-19; el `legion-1` del tailnet está offline) |
+
+Modelo de PhoneBox: el **agent se instala en cada máquina** monitorizada (mide su propio host) y
+el celular tiene **una sola app** con las PCs emparejadas; el widget **"Computers"** permite
+saltar entre ellas (o se usan páginas por servidor).
+
+- **Opi**: build Linux **ARM64** de PhoneBox (glibc, compatible con Armbian).
+- **Colossus**: emparejamiento del celu vía **Tailscale** (PhoneBox documenta setup con Tailscale).
+- El usuario ya tiene Tailscale en su tailnet con Androids (`aquiles`, `daniels-tab-s10`),
+  pendiente de cuál será el panel.
 
 ## Decisiones tomadas
 
-1. (2025-12-13) Un solo proyecto en la PC, no dos separados. El celular se conecta a la PC.
-2. (2026-02-19) Herramienta confirmada: **PhoneBox**. Se descarta Netdata para este objetivo.
-3. PhoneBox en Linux se instala con:
+1. (2025-12-13) Un solo proyecto en la PC; el celular se conecta a las PCs.
+2. (2026-02-19) Herramienta confirmada: **PhoneBox**. Se descarta Netdata.
+3. (2026-02-19) Agent en las **tres** máquinas (opi, colossus, legion); celu empareja las tres.
+4. PhoneBox en Linux se instala con:
    `curl -fsSL https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.sh | bash`
    (descarga el release, verifica checksum, puede instalar la app Android por USB;
    settings en http://127.0.0.1:8765)
@@ -36,10 +48,17 @@ Usar PhoneBox para monitorear y controlar la máquina local (Omarchy/Linux):
 ## Estado actual
 
 - Directorio `~/legion/personal/homebox`: solo este AGENTS.md (vacío de código).
-- PhoneBox NO instalado todavía en la PC.
+- PhoneBox NO instalado todavía en ninguna máquina.
 - Pendiente de confirmar con el usuario:
-  - Modelo / versión de Android del celular a usar.
-  - Conexión USB o Wi-Fi.
+  - Qué Android será el panel (¿`aquiles`? ¿`daniels-tab-s10`? ¿otro?).
+  - Qué OS tiene Legion.
+
+## Plan de trabajo
+
+1. [ ] Instalar el agent en **opi** (esta máquina, ARM64) y probar.
+2. [ ] Instalar el agent en **colossus** (vía SSH) y emparejar por Tailscale.
+3. [ ] Instalar el agent en **legion** cuando esté prendido.
+4. [ ] Emparejar el celular con las tres máquinas y armar las páginas del panel.
 
 ## Convenciones para agentes
 
