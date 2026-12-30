@@ -13,12 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Projects/Personal/openhack/AGENTS.md",
+                "file": "Diario/2026-12-29.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "AGENTS"
+              "title": "2026-12-29"
             }
           }
         ]
@@ -190,6 +193,7 @@
   },
   "active": "9143f91b4555c572",
   "lastOpenFiles": [
+    "Projects/Personal/openhack/AGENTS.md",
     "Diario/2026-12-21.md",
     "Diario/2026-12-10.md",
     "Inbox/2026-12-10 - Idea - cuando-me-bloqueo-con-un-probl.md",
@@ -215,7 +219,6 @@
     "Trash/pendientes-activos.md",
     "Home.md",
     "Resources/Diario/2026-10-07.md",
-    "Resources/Servicios.md",
     "Areas/Salud y Mente/Libros y Educacion/Educacion",
     "Areas/Salud y Mente/Libros y Educacion/Libros",
     "Areas/Salud y Mente/Metas y Deseos/Untitled",
