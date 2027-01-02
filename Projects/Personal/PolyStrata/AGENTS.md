@@ -78,12 +78,12 @@ follow it whether a person or an agent writes the text. The short version:
 - **Host hardware:** Intel Core i9-14900HX (32 threads), 64 GB DDR5 RAM (~62 GiB usable), NVIDIA RTX 4060 Laptop (**8 GB VRAM**), ~492 GB free NVMe.
 - **On-demand systemd service:** `~/.config/systemd/user/polystrata.service` runs `http://127.0.0.1:8080` with `--lazy --switch-on-request --idle-unload 300 --parallel 2` (0 VRAM idle; ~4–6 s cold load; auto-unloads after 5 min).
 - **Local model configs (`models-local/`):**
-  - `models-local/strata-qwen4.json` (`qwen4-35b-a3b`) and `models-local/strata-qwen36.json` (`qwen3.6-35b-a3b-coding`): both run on `engine-poly/strata-poly` (CUDA 13) at **96K context (`98304`)** with `--vram-pool --kv q8_0 --conversation-cache-mib 6144`.
+  - `models-local/strata-qwen4.json` (`qwen4-35b-a3b-swift`, alias `qwen4-35b-a3b`, using `qwen4-swift-local/qwen4-35b-a3b-swift-merged-Q4_K_M.gguf`) and `models-local/strata-qwen36.json` (`qwen3.6-35b-a3b-coding`): both run on `engine-poly/strata-poly` (CUDA 13) at **96K context (`98304`)** with `--vram-pool --kv q8_0 --conversation-cache-mib 6144`.
   - Both reuse existing Ollama `Q4_K_M` GGUF blobs via `--custom-gguf` (group `ollama` read permissions enabled on `/usr/share/ollama/.ollama/models/blobs/` — zero duplicate disk usage).
   - `models-local/before-load.sh` automatically unloads any active Ollama model before PolyStrata loads to prevent VRAM contention.
   - Standalone launcher scripts (`run-qwen4.sh`, `run-qwen36.sh`) and directories (`qwen4-local/`, `qwen36-local/`) also exist at repo root.
 - **Connected local clients:**
-  - **pi agent** (`~/.pi/agent/models.json`): provider `polystrata` with both models at `98304` context; `qwen4-35b-a3b` is the default model in `~/.pi/agent/settings.json`.
+  - **pi agent** (`~/.pi/agent/models.json`): provider `polystrata` with both models at `98304` context; `qwen4-35b-a3b-swift` is the default model in `~/.pi/agent/settings.json`.
   - **oterm** (`~/.local/share/oterm/config.json`): `openaiCompatible` provider `polystrata`, auto-reads `98304` context from `/v1/models`.
 - **Measured benchmarks (same `Q4_K_M` GGUF, RTX 4060 8 GB):**
   - `qwen4-35b-a3b`: **62.8 – 83.9 tok/s** decode, up to **725.7 tok/s** prefill (~2× faster than Ollama's 30–38 tok/s; ~78–94% expert hit rate in VRAM).
